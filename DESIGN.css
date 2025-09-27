@@ -1,0 +1,185 @@
+*{
+    margin: 0px;
+}
+body{
+    background-color: black;
+    width: auto;
+}
+
+header{
+    float: right;
+    margin-top: 5px;
+    padding-inline: 300px;
+    cursor: pointer;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+.nav .list-item:nth-child(1) {
+    color: white;
+    padding: 15px;
+}
+
+.nav .list-item:nth-child(1):hover {
+    background-color:cadetblue;
+    border-radius: 5px;
+    border-color: blue;
+}
+
+.nav .list-item:nth-child(2) {
+    color: white;
+    padding: 15px;
+}
+
+.nav .list-item:nth-child(2):hover {
+    background-color:cadetblue;
+    border-radius: 5px;
+}
+.nav .list-item:nth-child(3) {
+    color: white;
+    padding: 15px;
+}
+
+.nav .list-item:nth-child(3):hover {
+   background-color:cadetblue;
+    border-radius: 5px;
+}
+
+ul{
+    display: grid;
+    grid-auto-flow: column;
+    list-style: none;
+}
+li{
+    padding: 15px;
+}
+.nav .list-item {
+    transition: 0.5s ease-in-out;
+}
+img{
+    width: 300px;
+    height: 300px;
+    margin-left: 100px;
+    margin-top: 80px;
+    margin-bottom: 50px;
+    border-radius: 20px;
+}
+main{
+    display: grid;
+    grid-auto-flow: column;
+    width: auto;
+}
+.content{
+    padding: 20px;
+    width: 500px;
+    height: auto;
+    margin-top: 50px;
+    margin-left: 50px;
+    color: white;
+}
+h1{
+    padding: 10px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 35px;
+}
+h2{
+    padding: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+.card-section{
+    display: grid;
+    grid-auto-flow: column;
+    padding: 25px;
+    background-color:cornsilk;
+    height: 300px;
+    
+}
+.card-section .card1:nth-child(1){
+width: 300px;
+height: 150px;
+padding: 20px;
+border-radius: 10px;
+background-color:darkgray;
+cursor: default;
+}
+.card-section .card2:nth-child(2){
+width: 300px;
+height: 150px;
+padding: 20px;
+border-radius: 10px;
+background-color:darkgray;
+cursor: default;
+}
+.card-section .card3:nth-child(3){
+width: 300px;
+height: 150px;
+padding: 20px;
+border-radius: 10px;
+background-color:darkgray;
+cursor: default;
+}
+.card-section .card1:nth-child(1):hover{
+background-color: crimson;
+transition: 0.5s ease-in;
+}
+.card-section .card2:nth-child(2):hover{
+background-color: crimson;
+transition: 0.5s ease-in;
+}
+.card-section .card3:nth-child(3):hover{
+background-color: crimson;
+transition: 0.5s ease-in;
+}
+.footer{
+    color: black;
+    height: auto;
+    display: grid;
+    grid-auto-flow: column;
+    padding: 15px;
+}
+footer{
+     background-color: azure;
+}
+.footercontent1 img{
+    width: 50px;
+    height: 50px;
+}
+.footercontent2 img{
+    width: 50px;
+    height: 50px;
+}
+.footercontent3 img{
+    width: 50px;
+    height: 50px;
+}
+.footer .footercontent1 {
+    transition: transform 0.4s ease-in-out;
+    width: 50px;
+}
+.footer .footercontent1:nth-child(1):hover{
+    transform: translateY(-5px);
+    width: 50px;
+}
+.footer .footercontent2 {
+    transition: transform 0.4s ease-in-out;
+    width: 50px;
+}
+.footer .footercontent2:nth-child(2):hover{
+    transform: translateY(-5px);
+}
+.footer .footercontent3 {
+    transition: transform 0.4s ease-in-out;
+    width: 50px;
+}
+.footer .footercontent3:nth-child(3):hover{
+    transform: translateY(-5px);
+}
+#footer{
+    padding: 15px;
+}
